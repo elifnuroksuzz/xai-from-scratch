@@ -2,6 +2,10 @@
 
 Açıklanabilir yapay zekâ (XAI) yöntemlerinin yalnızca NumPy ile sıfırdan yazılmış uygulamaları. Amaç, `shap` ya da `lime` paketlerini kara kutu olarak çağırmak yerine her yöntemin ne hesapladığını açıkça görmek ve matematiksel özelliklerini testlerle doğrulamak.
 
+![Rastgele ormanda SHAP ve LIME karşılaştırması; ICE eğrileri ve PDP](docs/shap_lime_ice.png)
+
+Solda aynı tahmin için kesin SHAP ve LIME atıfları: rastgele ormanda iki yöntemin sıralaması neredeyse hiç örtüşmüyor. Sağda, eğimi başka bir özelliğe göre işaret değiştiren bir modelde PDP neredeyse düz çıkarken ICE eğrileri asıl etkiyi gösteriyor. Yeniden üretmek için: `python examples/plot_figures.py`.
+
 ## Yöntemler
 
 | Yöntem | Fonksiyon | Ne açıklar |
